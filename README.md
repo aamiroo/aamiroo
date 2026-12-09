@@ -78,13 +78,18 @@ My goal is to become a strong systems-oriented software engineer — from writin
 
 ## `04` // GITHUB TELEMETRY
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aamiroo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9" alt="GitHub Stats" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aamiroo&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9" alt="Top Languages" />
-
-</div>
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=aamiroo&show_icons=true&theme=tokyonight&title_color=B85C5C&icon_color=B85C5C&hide_border=true&bg_color=00000000&count_private=true"
+    alt="GitHub Stats"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=aamiroo&layout=compact&theme=tokyonight&title_color=B85C5C&icon_color=B85C5C&hide_border=true&bg_color=00000000&langs_count=8"
+    alt="Top Languages"
+  />
+</p>
 
 ---
 
